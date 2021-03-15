@@ -1,1 +1,1 @@
-Welcome to the stunning-octo-tribble wiki!
+Vítejte v dokumentaci k programu *stunning-octo-tribble*!
