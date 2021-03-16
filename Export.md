@@ -8,7 +8,7 @@ Jako formát vyberte v prvním řádku `csv`. Struktura vytvořeného souboru bu
 
 První řádek souboru obsahuje neměnná data `Datum,Čas,Délka,Typ`. Následující řádky obsahují 4 hodnoty oddělené čárkou:
 
-1. Datum události v lokálním formátu.
+1. Datum události v ISO formátu `YYYY-MM-DD`.
 2. Čas ve formátu `HH:MM`, který udává, kdy daná událost začala.
 3. Délka události ve formátu `HH:MM`.
 4. Typ události: `1` - Práce, `2` - Dovolená, `3` - Nemoc
