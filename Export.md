@@ -2,6 +2,9 @@ Program umožňuje export dat do souboru. V současné době podporuje pouze for
 
 Pro zobrazení dialogového okna umožňující export dat klikněte na *Menu v horní liště ➜ Export dat*. Poté v daném okně můžete navolit formát a soubor, do kterého chcete exportovat.
 
+Po navolení potřebných informací se rozsvítí tlačítko *Exportovat*. Stav exportu můžete sledovat v oblasti nad tlačítky. Průběh je vyznačen ve vertikálním sloupci, u něj se také zobrazují informace o dokončení exportu nebo chybová hláška v případě nezdaru.
+
+
 ## Export do CSV
 
 Jako formát vyberte v prvním řádku `csv`. Struktura vytvořeného souboru bude následující:
