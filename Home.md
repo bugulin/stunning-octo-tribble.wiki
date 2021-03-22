@@ -7,7 +7,7 @@ V horní liště se nacházejí čtyři tlačítka:
 - **(1)** slouží na přepínání viditelnosti levého panelu,
 - pomocí **(2)** lze vybrat měsíc,
 - **(3)** uloží data do databáze (pokud není co uložit, tlačítko znecitliví),
-- tlačítkem **(4)** lze rozkliknout (*Menu*)[#Menu].
+- tlačítkem **(4)** lze rozkliknout [*Menu*](#menu).
 
 Pomocí levého panelu **(5)** se spravují "pracovníci". Tento panel lze skrýt tlačítkem (1). V hlavní části okna se nachází pracovní plocha **(6)**, kde lze po vybrání nějakého pracovníka upravovat jeho docházku.
 
