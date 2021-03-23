@@ -25,6 +25,8 @@ Docházka pracovníků je tvořena jednotlivými událostmi. Každá událost pr
 
 Události lze upravovat v hlavní pracovní ploše (musí být vybrán nějaký pracovník). Při kliknutí do volného času se zobrazí okénko, kde můžete zadat údaje pro vytvoření nové události. Při kliknutí na již existující událost se otevře okénko pro upravení nebo smazání dané události. Zadané údaje se uloží pouze při kliknutí na tlačítko *Uložit*. Pokud změny uložit nechcete, můžete okénko zavřít klávesou *Escape* nebo kliknutím mimo pracovní plochu.
 
+Pokud tlačítko *Uložit* v okénku události znecitliví, pak nejsou zadané časy validní: Buď je nastaven začátek události později než její konec, událost se překrývá s jinou, nebo je událost příliš krátká (minimální doba je 10 minut).
+
 Pro rychlejší změnu času můžete buď přímo napsat číslo do některého ze vstupů, nebo použít klávesy *Page Up* a *Page Down* pro posun po 6 hodinách, resp. 15 minutách.
 
 
